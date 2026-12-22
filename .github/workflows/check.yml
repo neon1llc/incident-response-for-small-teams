@@ -4,7 +4,7 @@ name: check
 # pointing at a file that exists
 on:
   push:
-    branches: [main]
+    branches: [main, 'fix/**']
   pull_request:
 
 # A newer push to a branch or pull request replaces its older checks; nothing here deploys
