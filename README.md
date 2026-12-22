@@ -46,7 +46,7 @@ If something is happening right now, go to [the first hour](runbook/first-hour.m
 
 ## What this isn't
 
-This is training, not legal advice or an incident response service. Notification duties vary by jurisdiction, sector, and contract, and depend on the facts and the data, so decide them with a lawyer. Deadlines here are examples, each with the law or rule it comes from named. Rules change, so every page that relies on an outside fact lists its sources, and the [notification rules](reference/notification-rules.md) link to each rule's official text. NIST, CISA, the FTC, HHS, and the other sources are described in our own words. See [ATTRIBUTIONS.md](ATTRIBUTIONS.md).
+This is training, not legal advice or an incident response service. Notification duties vary by jurisdiction, sector, and contract, and depend on the facts and the data, so decide them with a lawyer. Deadlines here are examples, each with the law or rule it comes from named. Rules change, so every page that relies on an outside fact lists its sources, and the [notification rules](reference/notification-rules.md) link to each rule's official text. NIST, CISA, the FTC, HHS, and the other sources are described in neon1's own words. See [ATTRIBUTIONS.md](ATTRIBUTIONS.md).
 
 ## Checking a change
 

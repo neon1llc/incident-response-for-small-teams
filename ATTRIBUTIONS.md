@@ -1,6 +1,6 @@
 # Attributions
 
-Incident Response for Small Teams is written in our own words. Each page lists the sources behind it. These are the main ones.
+Incident Response for Small Teams is written in neon1's own words. Each page lists the sources behind it. These are the main ones.
 
 ## Primary sources
 
