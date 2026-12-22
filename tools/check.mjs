@@ -1,5 +1,9 @@
-// check.mjs: the repository's one check. Every content page has front matter with a title and
-// description, and every relative Markdown link points at a file that exists. No dependencies.
+// tools/check.mjs - Run the repository's one check, with no dependencies.
+// Usage: node tools/check.mjs
+//
+// Every content page has front matter with a title and description, and every relative Markdown
+// link points at a file that exists.
+
 import { readFileSync, readdirSync, statSync, existsSync } from "node:fs";
 import { join, dirname, resolve, relative } from "node:path";
 
