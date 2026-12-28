@@ -4,8 +4,6 @@
 
 From [neon1](https://neon1.tech).
 
-**Status:** stable. Accuracy and source updates only, no new modules for now.
-
 ---
 
 Use it to rehearse a specific risk, review a response plan, or settle how you work with an IT or security provider.
@@ -44,9 +42,9 @@ If something is happening right now, go to [the first hour](runbook/first-hour.m
 - [SOC 2 Readiness](https://github.com/neon1llc/soc-2-readiness): its incident controls ask for a plan, a log, and a yearly tabletop, which this kit provides.
 - [Compliance Basics](https://github.com/neon1llc/compliance-basics): the rules behind the notice duties in the notification rules here, such as HIPAA and the FTC Safeguards Rule.
 
-## What this isn't
+## Scope and sources
 
-This is training, not legal advice or an incident response service. Notification duties vary by jurisdiction, sector, and contract, and depend on the facts and the data, so decide them with a lawyer. Deadlines here are examples, each with the law or rule it comes from named. Rules change, so every page that relies on an outside fact lists its sources, and the [notification rules](reference/notification-rules.md) link to each rule's official text. NIST, CISA, the FTC, HHS, and the other sources are described in our own words. See [ATTRIBUTIONS.md](ATTRIBUTIONS.md).
+This is training, not legal advice. Notification duties vary by place, sector, and contract, so confirm yours with a lawyer. Every page that relies on an outside fact lists its sources, and the [notification rules](reference/notification-rules.md) link to each rule's official text. NIST, CISA, the FTC, HHS, and the other sources are described in our own words. See [ATTRIBUTIONS.md](ATTRIBUTIONS.md).
 
 ## Checking a change
 
